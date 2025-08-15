@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>User Directory</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="app-header">
+        <div class="container">
+            <h1><i class="fas fa-users"></i> User Directory</h1>
+            <p class="subtitle">Explore user profiles from our database</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="controls-panel">
+            <div class="search-box">
+                <i class="fas fa-search"></i>
+                <input type="text" id="search-input" placeholder="Search users...">
+            </div>
+            <button id="reload-btn" class="action-btn primary">
+                <i class="fas fa-sync-alt"></i>
+                <span>Reload Data</span>
+            </button>
+        </div>
+
+        <div id="status-container">
+            <div id="loading-indicator" class="status-message loading">
+                <i class="fas fa-circle-notch fa-spin"></i>
+                <span>Loading user data...</span>
+            </div>
+            <div id="error-container" class="status-message error">
+                <i class="fas fa-exclamation-circle"></i>
+                <span id="error-message">Error loading data</span>
+            </div>
+            <div id="empty-container" class="status-message empty">
+                <i class="fas fa-info-circle"></i>
+                <span>No users found</span>
+            </div>
+        </div>
+
+        <div id="user-container" class="user-grid"></div>
+    </main>
+
+    <footer class="app-footer">
+        <div class="container">
+            <p>© 2023 User Directory App | Data from <a href="https://jsonplaceholder.typicode.com/" target="_blank">JSONPlaceholder</a></p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
